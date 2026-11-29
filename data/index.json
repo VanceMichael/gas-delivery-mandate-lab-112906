@@ -56,5 +56,29 @@
       "swap": null,
       "day": null
     }
+  },
+  "supply-reports": {
+    "description": "上游就实际供气出具修订回执，corrects 可指向同一原回执的旧版本",
+    "fields": {
+      "id": null,
+      "nomination": "nominations",
+      "trade": null,
+      "revision": null,
+      "kind": null,
+      "quantity": null,
+      "at": null,
+      "corrects": null
+    }
+  },
+  "billing-notes": {
+    "description": "厂商会计发出的周期关账与收到分户报告的声明",
+    "fields": {
+      "id": null,
+      "site": null,
+      "composite": null,
+      "measurement": "measurements",
+      "kind": null,
+      "at": null
+    }
   }
 }

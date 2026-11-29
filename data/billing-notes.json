@@ -1,0 +1,34 @@
+[
+  {
+    "id": "close-r",
+    "site": "site-r",
+    "composite": "morning",
+    "measurement": "met-1",
+    "kind": "closed-regular-only",
+    "at": "12-04T14:00"
+  },
+  {
+    "id": "close-t",
+    "site": "site-t",
+    "composite": "morning",
+    "measurement": "met-1",
+    "kind": "closed-regular-only",
+    "at": "12-04T14:00"
+  },
+  {
+    "id": "split-r",
+    "site": "site-r",
+    "composite": "morning",
+    "measurement": "met-2",
+    "kind": "split-received",
+    "at": "12-04T18:10"
+  },
+  {
+    "id": "split-t",
+    "site": "site-t",
+    "composite": "morning",
+    "measurement": "met-3",
+    "kind": "split-received",
+    "at": "12-04T18:12"
+  }
+]

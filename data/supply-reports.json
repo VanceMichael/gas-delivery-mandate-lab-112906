@@ -1,0 +1,52 @@
+[
+  {
+    "id": "supply-r1",
+    "nomination": "gas-1",
+    "trade": null,
+    "revision": 1,
+    "kind": "delivered",
+    "quantity": 1900,
+    "at": "12-04T12:04",
+    "corrects": null
+  },
+  {
+    "id": "supply-t1",
+    "nomination": "gas-3",
+    "trade": null,
+    "revision": 1,
+    "kind": "delivered",
+    "quantity": 1300,
+    "at": "12-04T12:06",
+    "corrects": null
+  },
+  {
+    "id": "supply-x1",
+    "nomination": "gas-3",
+    "trade": "swap-a",
+    "revision": 1,
+    "kind": "not-confirmed",
+    "quantity": 400,
+    "at": "12-04T12:12",
+    "corrects": null
+  },
+  {
+    "id": "supply-x2",
+    "nomination": "gas-3",
+    "trade": "swap-a",
+    "revision": 2,
+    "kind": "confirmed-and-delivered",
+    "quantity": 400,
+    "at": "12-04T18:05",
+    "corrects": "supply-x1"
+  },
+  {
+    "id": "supply-r2",
+    "nomination": "gas-1",
+    "trade": null,
+    "revision": 2,
+    "kind": "delivery-correction",
+    "quantity": 1500,
+    "at": "12-04T18:06",
+    "corrects": "supply-r1"
+  }
+]
