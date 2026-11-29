@@ -1,0 +1,20 @@
+[
+  {
+    "id": "swap-a",
+    "from": "gas-1",
+    "to": "gas-3",
+    "volume": 400,
+    "seller": true,
+    "recipient": true,
+    "supplier": "unknown"
+  },
+  {
+    "id": "swap-b",
+    "from": "gas-2",
+    "to": "gas-3",
+    "volume": 500,
+    "seller": true,
+    "recipient": true,
+    "supplier": "rejected"
+  }
+]

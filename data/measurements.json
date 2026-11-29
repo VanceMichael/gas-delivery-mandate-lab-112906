@@ -1,0 +1,33 @@
+[
+  {
+    "id": "met-1",
+    "day": "12-04",
+    "composite": "morning",
+    "sites": [
+      "site-r",
+      "site-t"
+    ],
+    "volume": 3800,
+    "type": "total"
+  },
+  {
+    "id": "met-2",
+    "day": "12-04",
+    "composite": "morning",
+    "sites": [
+      "site-r"
+    ],
+    "volume": 1700,
+    "type": "split"
+  },
+  {
+    "id": "met-3",
+    "day": "12-04",
+    "composite": "morning",
+    "sites": [
+      "site-t"
+    ],
+    "volume": 2100,
+    "type": "split"
+  }
+]

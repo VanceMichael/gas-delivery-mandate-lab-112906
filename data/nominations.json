@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gas-1",
+    "mandate": "m-1",
+    "day": "12-04",
+    "amount": 2000,
+    "receipt": "R-7",
+    "state": "confirmed"
+  },
+  {
+    "id": "gas-2",
+    "mandate": "m-1",
+    "day": "12-05",
+    "amount": 2400,
+    "receipt": "R-8",
+    "state": "accepted"
+  },
+  {
+    "id": "gas-3",
+    "mandate": "m-2",
+    "day": "12-04",
+    "amount": 1300,
+    "receipt": "R-9",
+    "state": "confirmed"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "m-1",
+    "tenant": "陶厂",
+    "site": "site-r",
+    "from": "12-03",
+    "until": "12-07",
+    "max": 6500,
+    "revision": 1
+  },
+  {
+    "id": "m-2",
+    "tenant": "钢厂",
+    "site": "site-t",
+    "from": "12-03",
+    "until": "12-05",
+    "max": 7600,
+    "revision": 1
+  },
+  {
+    "id": "m-3",
+    "tenant": "陶厂",
+    "site": "site-r",
+    "from": "12-03",
+    "until": "12-04",
+    "max": 6500,
+    "revision": 2
+  }
+]

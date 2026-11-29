@@ -1,0 +1,60 @@
+{
+  "mandates": {
+    "description": "委托方对园区代购的范围，max 为立方米",
+    "fields": {
+      "id": null,
+      "tenant": null,
+      "site": null,
+      "from": null,
+      "until": null,
+      "max": null,
+      "revision": null
+    }
+  },
+  "nominations": {
+    "description": "上游收到的定额，receipt 是供方给的关联键",
+    "fields": {
+      "id": null,
+      "mandate": "mandates",
+      "day": null,
+      "amount": null,
+      "receipt": null,
+      "state": null
+    }
+  },
+  "trades": {
+    "description": "周内更换本来可交付的量，需要三方确认",
+    "fields": {
+      "id": null,
+      "from": "nominations",
+      "to": "nominations",
+      "volume": null,
+      "seller": null,
+      "recipient": null,
+      "supplier": null
+    }
+  },
+  "measurements": {
+    "description": "计量方原始记录，total 无法从一笔合并读数推定各户的份量",
+    "fields": {
+      "id": null,
+      "day": null,
+      "composite": null,
+      "sites": null,
+      "volume": null,
+      "type": null
+    }
+  },
+  "tariffs": {
+    "description": "站点报价按法定用户区分，金额均为每立方米的分",
+    "fields": {
+      "id": null,
+      "site": null,
+      "contract": null,
+      "regular": null,
+      "overage": null,
+      "swap": null,
+      "day": null
+    }
+  }
+}

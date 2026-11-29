@@ -1,0 +1,20 @@
+[
+  {
+    "id": "price-r",
+    "site": "site-r",
+    "contract": "陶厂",
+    "regular": 187,
+    "overage": 318,
+    "swap": 244,
+    "day": "12-04"
+  },
+  {
+    "id": "price-t",
+    "site": "site-t",
+    "contract": "钢厂",
+    "regular": 191,
+    "overage": 327,
+    "swap": 252,
+    "day": "12-04"
+  }
+]
