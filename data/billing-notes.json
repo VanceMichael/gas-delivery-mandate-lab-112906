@@ -5,7 +5,9 @@
     "composite": "morning",
     "measurement": "met-1",
     "kind": "closed-regular-only",
-    "at": "12-04T14:00"
+    "at": "12-04T14:00",
+    "settledScope": "pre-morning",
+    "settledCents": 187000
   },
   {
     "id": "close-t",
@@ -13,7 +15,9 @@
     "composite": "morning",
     "measurement": "met-1",
     "kind": "closed-regular-only",
-    "at": "12-04T14:00"
+    "at": "12-04T14:00",
+    "settledScope": "pre-morning",
+    "settledCents": 191000
   },
   {
     "id": "split-r",
@@ -21,7 +25,9 @@
     "composite": "morning",
     "measurement": "met-2",
     "kind": "split-received",
-    "at": "12-04T18:10"
+    "at": "12-04T18:10",
+    "settledScope": null,
+    "settledCents": null
   },
   {
     "id": "split-t",
@@ -29,6 +35,8 @@
     "composite": "morning",
     "measurement": "met-3",
     "kind": "split-received",
-    "at": "12-04T18:12"
+    "at": "12-04T18:12",
+    "settledScope": null,
+    "settledCents": null
   }
 ]

@@ -78,7 +78,9 @@
       "composite": null,
       "measurement": "measurements",
       "kind": null,
-      "at": null
+      "at": null,
+      "settledScope": null,
+      "settledCents": null
     }
   }
 }

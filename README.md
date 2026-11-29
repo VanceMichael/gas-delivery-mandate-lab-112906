@@ -13,6 +13,6 @@
 - `data/measurements.json`。计量方原始记录，total 无法从一笔合并读数推定各户的份量。字段为 `id`, `day`, `composite`, `sites`, `volume`, `type`。
 - `data/tariffs.json`。站点报价按法定用户区分，金额均为每立方米的分。字段为 `id`, `site`, `contract`, `regular`, `overage`, `swap`, `day`。
 - `data/supply-reports.json`。上游就实际供气出具修订回执，corrects 可指向同一原回执的旧版本。字段为 `id`, `nomination`, `trade`, `revision`, `kind`, `quantity`, `at`, `corrects`。`nomination` 引用 `nominations` 的记录标识。
-- `data/billing-notes.json`。厂商会计发出的周期关账与收到分户报告的声明。字段为 `id`, `site`, `composite`, `measurement`, `kind`, `at`。`measurement` 引用 `measurements` 的记录标识。
+- `data/billing-notes.json`。厂商会计发出的周期关账与收到分户报告的声明。字段为 `id`, `site`, `composite`, `measurement`, `kind`, `at`, `settledScope`, `settledCents`。`settledScope` 是该周期内已经完成分户和结算的其他时段，`settledCents` 是其已结金额，单位为分。`measurement` 引用 `measurements` 的记录标识。
 
 `id` 是资料台记录标识。业务系统的编号和回执序号按各来源声明的范围解释。
